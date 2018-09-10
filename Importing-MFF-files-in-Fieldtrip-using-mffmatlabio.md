@@ -2,7 +2,7 @@ MFFMatlabIO is now the default import program for MFF files in Fieldtrip.
 
 First download the latest version of [Fieldtrip](http://www.fieldtriptoolbox.org/download)
 
-Then, download an MFF test file at this address [MFF file](NIA_333ms_HCGSN32_test01.mff.zip "MFF file") and unzip it. Start a Matlab session. 
+Then, download the [MFF test file](NIA_333ms_HCGSN32_test01.mff.zip "MFF file") and unzip it. Start a Matlab session. 
 
 Make sure that the Fieldtrip main folder is in your path and that the folder _NIA_333ms_HCGSN32_test01.mff_ (which you have downloaded above) is in your current Matlab path. On the Matlab command line type
 

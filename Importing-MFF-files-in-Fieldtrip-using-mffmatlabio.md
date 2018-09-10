@@ -1,5 +1,19 @@
-Download test file at this address [MFF file](NIA_333ms_HCGSN32_test01.mff.zip "MFF file")
+First download the latest version of [Fieldtrip](http://www.fieldtriptoolbox.org/download)
+
+Then, download an MFF test file at this address [MFF file](NIA_333ms_HCGSN32_test01.mff.zip "MFF file") and unzip it. Start a Matlab session. 
+
+Make sure that the Fieldtrip main folder is in your path and that the file NIA_333ms_HCGSN32_test01.mff.zip is in your current path. On the Matlab command line type
 
 ```matlab
 hdr = ft_read_header(fullfile(pwd, 'NIA_333ms_HCGSN32_test01.mff'));
+events = ft_read_event(fullfile(pwd, 'NIA_333ms_HCGSN32_test01.mff'), 'header', hdr);
+data = ft_read_data(fullfile(pwd, 'NIA_333ms_HCGSN32_test01.mff'), 'header', hdr);
 ```
+
+Plot and check the data
+
+```matlab
+figure; plot(data(:,1:1000)' + repmat([1:size(data,1)]*100, [1000 1]));
+```
+
+![](Fieldtrip_data_plot.png)

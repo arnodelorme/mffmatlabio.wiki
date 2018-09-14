@@ -19,3 +19,9 @@ figure; plot(data(:,1:1000)' + repmat([1:size(data,1)]*100, [1000 1]));
 ```
 
 ![](Fieldtrip_data_plot.png)
+
+Writing the data back to MFF format
+
+```matlab
+ft_write_data(tmpfile, data, 'header', hdr, 'event', events, 'dataformat', 'mff');
+```

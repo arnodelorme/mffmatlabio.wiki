@@ -1,6 +1,6 @@
 The test below were performed using Python 3.6 but might also work on 2.7. The script below assumes that Python and the pip package are already installed.
 
-First install [Octave](https://www.gnu.org/software/octave/download.html) on your computer. We recommend version 4.4 or later. Second install the Oct2py and MNE librairies as shown below.
+First install [Octave](https://www.gnu.org/software/octave/download.html) on your computer. We recommend version 4.4 or later. Second install the Oct2py and MNE librairies as shown below. Then, download the [MFF test file](NIA_333ms_HCGSN32_test01.mff.zip "MFF file") and unzip it.
 
 ```bash
 pip install oct2py
@@ -17,8 +17,8 @@ import mne
 # add the path to the mffmatlabio plugin
 octave.addpath('/matlab/eeglab/plugins/mffmatlabio')
 
-# you will need to replace this file name with your data file
-EEG = octave.mff_import('sample_file.mff')
+# note that you need to start python of run the python script in the same folder as this file
+EEG = octave.mff_import('NIA_333ms_HCGSN32_test01.mff')
 
 # create MNE structures
 ch_names = EEG.chanlocs['labels'].tolist();

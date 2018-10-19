@@ -21,12 +21,14 @@ octave.addpath('/matlab/eeglab/plugins/mffmatlabio')
 EEG = octave.mff_import('sample_file.mff')
 
 # create MNE structures
-ch_names = res.chanlocs['labels'].tolist();
-info = mne.create_info(ch_names=ch_names[0], sfreq=res.srate, ch_types='eeg')
-raw = mne.io.RawArray(res.data, info)
+ch_names = EEG.chanlocs['labels'].tolist();
+info = mne.create_info(ch_names=ch_names[0], sfreq=EEG.srate, ch_types='eeg')
+raw = mne.io.RawArray(EEG.data, info)
 
 # plot data
 raw.plot(scalings={'eeg': 'auto'}, title='Data from MFFMatlabIO')
 ```
+
+The plot below will pop up. Extracting event annotation from the will require a little bit more work.
 
 ![](mne_screen_capture.png)

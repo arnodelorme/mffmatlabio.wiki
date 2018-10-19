@@ -25,3 +25,7 @@ Writing the data back to MFF format
 ```matlab
 ft_write_data(fullfile(pwd, 'test.mff'), data, 'header', hdr, 'event', events, 'dataformat', 'mff');
 ```
+
+Import back into Netstation
+
+![](netstation_plot.png)

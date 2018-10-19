@@ -14,10 +14,10 @@ Start Python and type the following
 from oct2py import octave
 import mne
 
-# add the path to the mffmatlabio plugin - you might have to change this command based on your local path
+# add the path to the mffmatlabio plugin - change this line based on your local path
 octave.addpath('/matlab/eeglab/plugins/mffmatlabio')
 
-# note that you need to start python of run the python script in the same folder as this file
+# note that you should start python in the same folder as this MFF file
 EEG = octave.mff_import('NIA_333ms_HCGSN32_test01.mff')
 
 # create MNE structures

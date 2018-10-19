@@ -1,5 +1,6 @@
-First install Octave on your computer. We recommend version 4.4 or later.
-Second install the Oct2py plugin and MNE. The test below were performed using Python 3.6 but might also work on 2.7
+The test below were performed using Python 3.6 but might also work on 2.7. The script below assumes that Python and the pip package are already installed.
+
+First install [Octave](https://www.gnu.org/software/octave/download.html) on your computer. We recommend version 4.4 or later. Second install the Oct2py and MNE librairies as shown below.
 
 ```bash
 pip install oct2py
@@ -28,3 +29,4 @@ raw = mne.io.RawArray(res.data, info)
 raw.plot(scalings={'eeg': 'auto'}, title='Data from MFFMatlabIO')
 ```
 
+![](mne_screen_capture.png)

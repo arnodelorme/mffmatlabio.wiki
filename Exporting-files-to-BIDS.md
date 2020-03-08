@@ -2,4 +2,6 @@ In this tutorial, we will see how to export files to BIDS.
 
 First the [bids-matlab-tools](https://github.com/sccn/bids-matlab-tools) plugin of EEGLAB must be installed. This can be done from the EEGLAB plugin manager (EEGLAB menu item "File > Manage EEGLAB extensions"). 
 
-Once the plugin has been installed, an EEGLAB study must be created.
+Once the plugin has been installed, an EEGLAB study must be created. We will be using [this collection](xxxxx) of 20 MFF files (the final BIDS exported version that contain all documentation about this experiment is available on [Openneuro](xxxx)).
+
+After downloading the files above (the version of the files before conversion to BIDS, we need to import them in EEGLAB and create a STUDY.

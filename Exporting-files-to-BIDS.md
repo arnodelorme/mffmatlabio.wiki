@@ -8,4 +8,4 @@ After downloading the files above (the version of the files before conversion to
 
 Use EEGLAB menu item **File > Import data > Using EEGLAB functions and plugins > From EGI/Phillips .mff file**. Select a collection of files as shown below. Note that selecting a collection of file is only possible when they are in the same folder.
 
-![](bids_mff_folder)
+![](bids_mff_folder.png)

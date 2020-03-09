@@ -1,0 +1,22 @@
+To install the Mffmatlabio plugin, simply use the EEGLAB plugin manager. After installing EEGLAB, select menu item  **File > Manage EEGLAB extensions** as shown below.
+
+![](EEGLAB_install1.png)
+
+Select the Mffmatlabio plugin and press install. After installing the plugin, a new menu appears in the import menu of EEGLAB **File > Import data > Using EEGLAB functions and plugins > From EGI/Phillips .mff file**. Note that this menu is already present even when the plugin is not installed and will prompt you to install the plugin if it has not been installed already.
+
+![](EEGLAB_install2.png)
+
+Selecting this menu prompt an interface to select an MFF ressource as shown below.
+
+![](mff_import.png)
+
+Select a file and press **Open**. The import function will then prompt you about which MFF field or key should be mapped to EEGLAB data type. The selection will depend on your experiment and how you are collecting information during raw data collection. The field MFF event **Code** usually contains relevant information that may be used for EEGLAB type. Note that a combination of fields or keys may be selected. If you select more than one field, the import function will concatenate the field for each event.
+
+![](mff_import_code_select.png)
+
+Once you press OK, the import function will import the data and show the result in the main EEGLAB graphic interface.
+
+![](mff_import_info.png)
+
+You may then use EEGLAB as you would with any other dataset. Refer to the [EEGLAB tutorial](https://sccn.ucsd.edu/wiki/EEGLAB_Wiki) for more information.
+

@@ -1,4 +1,10 @@
-Selecting this menu prompt an interface to select an MFF ressource as shown below.
+Select EEGLAB menu item **File > Import data > Using EEGLAB functions and plugins > From EGI/Phillips .mff file** as shown below.
+
+![](EEGLAB_install2.png)
+
+If the MFFmatlabio plugin has not be installed, EEGLAB will prompt you to install it (see also plugin installation).
+Note that this menu is already present even when the plugin is not installed and will prompt you to install the plugin if it has not been installed already.
+prompt an interface to select an MFF ressource as shown below.
 
 ![](mff_import.png)
 

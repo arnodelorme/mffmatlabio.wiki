@@ -2,9 +2,7 @@ Select EEGLAB menu item **File > Import data > Using EEGLAB functions and plugin
 
 ![](EEGLAB_install2.png)
 
-If the MFFmatlabio plugin has not be installed, EEGLAB will prompt you to install it (see also [plugin installation](Plugin-installation)).
-Note that this menu is already present even when the plugin is not installed and will prompt you to install the plugin if it has not been installed already.
-prompt an interface to select an MFF ressource as shown below.
+If the MFFmatlabio plugin has not be installed, EEGLAB will prompt you to install it (see also [plugin installation](Plugin-installation)). After this, MFFmatlabio will prompt an interface to select an MFF ressource as shown below.
 
 ![](mff_import.png)
 
